@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calfit — 일정과 분리된 나만의 운동 기록</title>
+  <meta name="description" content="Calfit은 운동만을 위한 캘린더입니다. 운동 이름이 그대로 달력에, 연속 스트릭으로 동기부여, 홈·잠금화면 위젯까지." />
+  <meta property="og:title" content="Calfit — 나만의 운동 기록" />
+  <meta property="og:description" content="운동만을 위한 캘린더. 스트릭으로 꾸준하게." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+  <style>
+    :root {
+      --void:#0A0A0F; --panel:#13131C; --panel-soft:#1A1A26; --border:#262633;
+      --text:#E8E8F0; --dim:#7C7C92; --indigo:#6366F1; --starlight:#A5B4FC;
+      --sports:#FBBF24; --yoga:#34D399; --cardio:#22D3EE;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family:"Pretendard Variable",-apple-system,system-ui,sans-serif;
+      background:var(--void); color:var(--text); line-height:1.6;
+      -webkit-font-smoothing:antialiased; overflow-x:hidden;
+    }
+    a { color:inherit; text-decoration:none; }
+    .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+
+    /* Hero */
+    .hero { text-align:center; padding:110px 24px 70px;
+      background:radial-gradient(ellipse at top,#232347 0%,var(--void) 60%); }
+    .logo { font-size:30px; font-weight:800; letter-spacing:-0.01em; }
+    .logo .dot { color:var(--indigo); }
+    h1 { font-size:clamp(40px,7vw,76px); font-weight:800; letter-spacing:-0.03em;
+      line-height:1.1; margin:48px 0 0; }
+    h1 .grad { background:linear-gradient(90deg,var(--starlight),var(--indigo));
+      -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+    .sub { color:var(--dim); font-size:clamp(17px,2.4vw,22px); margin-top:24px; font-weight:500; }
+    .cta { display:inline-flex; gap:12px; margin-top:40px; }
+    .badge { background:var(--panel); border:1px solid var(--border); border-radius:14px;
+      padding:14px 22px; font-weight:700; font-size:15px; color:var(--text); }
+    .badge.soon { color:var(--dim); }
+
+    /* Shots */
+    .shots { display:flex; gap:26px; justify-content:center; flex-wrap:wrap;
+      padding:20px 24px 80px; background:radial-gradient(ellipse at top,#15152a 0%,var(--void) 55%); }
+    .shots img { width:240px; border-radius:30px; border:1px solid var(--border);
+      box-shadow:0 30px 70px rgba(0,0,0,.5); }
+
+    /* Features */
+    .feat { padding:80px 24px; }
+    .feat h2 { text-align:center; font-size:clamp(28px,4vw,42px); font-weight:800;
+      letter-spacing:-0.02em; margin-bottom:14px; }
+    .feat .lead { text-align:center; color:var(--dim); margin-bottom:54px; font-size:17px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:20px; padding:30px; }
+    .card .ic { font-size:34px; }
+    .card h3 { font-size:20px; font-weight:700; margin:16px 0 8px; }
+    .card p { color:var(--dim); font-size:15px; }
+
+    /* Privacy strip */
+    .strip { background:var(--panel-soft); border-top:1px solid var(--border);
+      border-bottom:1px solid var(--border); padding:60px 24px; text-align:center; }
+    .strip h2 { font-size:clamp(24px,3.4vw,34px); font-weight:800; }
+    .strip p { color:var(--dim); margin-top:14px; max-width:600px; margin-inline:auto; }
+
+    footer { padding:50px 24px; text-align:center; color:var(--dim); font-size:14px; }
+    footer a { color:var(--starlight); font-weight:600; }
+    footer .links { margin-bottom:16px; display:flex; gap:20px; justify-content:center; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="logo">Calfit<span class="dot">.</span></div>
+    <h1>일정과 분리된<br><span class="grad">나만의 운동 기록</span></h1>
+    <p class="sub">할 일 앱에 운동이 묻히지 않게.<br>운동만을 위한 깔끔한 캘린더.</p>
+    <div class="cta">
+      <span class="badge soon">🍎 App Store 출시 예정</span>
+    </div>
+  </section>
+
+  <section class="shots">
+    <img src="img/01-calendar.png" alt="Calfit 운동 달력" />
+    <img src="img/02-streak.png" alt="Calfit 연속 스트릭" />
+    <img src="img/05-widget.png" alt="Calfit 잠금화면 위젯" />
+  </section>
+
+  <section class="feat wrap">
+    <h2>꾸준함을 위한 모든 것</h2>
+    <p class="lead">기록은 가볍게, 동기부여는 확실하게.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">📅</div><h3>운동 캘린더</h3>
+        <p>운동 이름이 그대로 달력에. 종류별 색으로 한눈에 보고, 완료하면 체크.</p></div>
+      <div class="card"><div class="ic">🔥</div><h3>연속 스트릭</h3>
+        <p>완료한 날이 이어질수록 쌓이는 스트릭. 끊기지 않게 매일 동기부여.</p></div>
+      <div class="card"><div class="ic">🎯</div><h3>월간 목표</h3>
+        <p>전체·운동 종류별로 목표를 세우고 진행률을 한눈에 추적.</p></div>
+      <div class="card"><div class="ic">📲</div><h3>홈·잠금화면 위젯</h3>
+        <p>앱을 열지 않아도 스트릭과 오늘 운동이 위젯에 바로.</p></div>
+      <div class="card"><div class="ic">⚡</div><h3>빠른 기록</h3>
+        <p>종류 선택하고 이름만. 완료는 체크 한 번. 군더더기 없이.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>안전한 동기화</h3>
+        <p>로그인하면 클라우드로 기기 간 동기화. 게스트로 가볍게 시작도 가능.</p></div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <h2>운동만, 깔끔하게.</h2>
+    <p>Calfit은 운동 기록에만 집중합니다. 복잡한 할 일·일정에 운동이 섞이지 않게, 오직 “내가 얼마나 꾸준한가”만 보여줍니다.</p>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="https://kizzuc25.github.io/calfit-support/">고객지원</a>
+      <a href="https://kizzuc25.github.io/calfit-support/privacy.html">개인정보 처리방침</a>
+      <a href="mailto:kizzuc25@gmail.com">문의</a>
+    </div>
+    © 2026 Hatysa AI Studio · Calfit
+  </footer>
+</body>
+</html>
